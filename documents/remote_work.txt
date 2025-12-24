@@ -1,0 +1,18 @@
+Remote Work Policy (Effective Jan 2025)
+
+Eligibility:
+- Full-time employees with 6+ months tenure
+- Roles that do not require physical presence (e.g., software engineering, design, analytics)
+
+Expectations:
+- Core collaboration hours: 10 AM – 3 PM local time
+- Must be available on Slack/email during core hours
+- Weekly team sync attendance is mandatory
+
+Equipment:
+- Company provides laptop, monitor, and headset
+- Home internet stipend: $50/month (submit receipt quarterly)
+
+Review:
+- Remote status reviewed quarterly by manager
+- Violation of productivity or communication norms may result in return-to-office requirement.

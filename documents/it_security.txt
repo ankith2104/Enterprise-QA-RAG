@@ -1,0 +1,16 @@
+Internal IT Security Guidelines
+
+Password Policy:
+- Passwords must be at least 12 characters long.
+- Must include uppercase, lowercase, number, and special character.
+- Passwords must be changed every 90 days.
+- Reuse of any of the last 5 passwords is prohibited.
+
+Device Security:
+- All company laptops must have full-disk encryption enabled.
+- Automatic screen lock after 10 minutes of inactivity is mandatory.
+- USB ports are restricted; only approved encrypted USB drives may be used.
+
+Incident Reporting:
+- Any suspected security breach must be reported immediately to security@company.com.
+- Failure to report may result in disciplinary action.
